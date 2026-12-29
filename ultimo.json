@@ -1,0 +1,26 @@
+{
+ "giorno": "prova",
+ "voci": [
+  {
+   "slug": "disney-supera-i-6-miliardi-di-dollari-al-box-office-globale-nel-2026",
+   "numero": "6 miliardi",
+   "titolo": "Disney oltre 6 miliardi di dollari al box office 2026",
+   "sito": "Movie",
+   "colore": "#ff3b4a"
+  },
+  {
+   "slug": "concorso-docenti-2027-aperte-le-domande-per-13-868-posti",
+   "numero": "13.868",
+   "titolo": "Concorso docenti 2027: domande aperte per 13.868 posti",
+   "sito": "Education",
+   "colore": "#7aa0ff"
+  },
+  {
+   "slug": "prysmian-rilevera-le-attivita-in-fibra-ottica-di-tkh-per-225-milioni",
+   "numero": "225 milioni",
+   "titolo": "Prysmian rileva il business fibra di TKH per 225 milioni",
+   "sito": "Tech",
+   "colore": "#ffe14a"
+  }
+ ]
+}
