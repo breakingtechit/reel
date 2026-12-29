@@ -1,24 +1,27 @@
 {
  "giorno": "prova",
- "formato": "vero",
+ "formato": "numeri",
  "voci": [
   {
-   "slug": "vega-c-porta-in-orbita-sei-satelliti-radar-italiani",
-   "titolo": "Vega C lancia sei satelliti radar italiani in orbita",
+   "slug": "disney-supera-i-6-miliardi-di-dollari-al-box-office-globale-nel-2026",
+   "numero": "6 miliardi",
+   "titolo": "Disney oltre 6 miliardi di dollari al box office 2026",
+   "sito": "Movie",
+   "colore": "#ff3b4a"
+  },
+  {
+   "slug": "concorso-docenti-2027-aperte-le-domande-per-13-868-posti",
+   "numero": "13.868",
+   "titolo": "Concorso docenti 2027: domande aperte per 13.868 posti",
+   "sito": "Education",
+   "colore": "#7aa0ff"
+  },
+  {
+   "slug": "prysmian-rilevera-le-attivita-in-fibra-ottica-di-tkh-per-225-milioni",
+   "numero": "225 milioni",
+   "titolo": "Prysmian rileva il business fibra di TKH per 225 milioni",
    "sito": "Tech",
    "colore": "#ffe14a"
-  },
-  {
-   "slug": "prisma-cerca-nel-vercellese-i-frammenti-del-bolide-del-22-dicembre",
-   "titolo": "Prisma cerca nel Vercellese i frammenti del bolide del 22 dicembre",
-   "sito": "Space",
-   "colore": "#b39bff"
-  },
-  {
-   "slug": "torino-mandibola-in-titanio-su-misura-per-ridare-funzioni-essenziali-a-un-18enne",
-   "titolo": "Torino, mandibola in titanio su misura per un 18enne",
-   "sito": "Health",
-   "colore": "#ff6b7a"
   }
  ]
 }
