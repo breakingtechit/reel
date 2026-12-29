@@ -1,0 +1,25 @@
+{
+ "giorno": "prova",
+ "formato": "vero",
+ "variante": 0,
+ "voci": [
+  {
+   "slug": "vega-c-porta-in-orbita-sei-satelliti-radar-italiani",
+   "titolo": "Vega C lancia sei satelliti radar italiani in orbita",
+   "sito": "Tech",
+   "colore": "#ffe14a"
+  },
+  {
+   "slug": "prisma-cerca-nel-vercellese-i-frammenti-del-bolide-del-22-dicembre",
+   "titolo": "Prisma cerca nel Vercellese i frammenti del bolide del 22 dicembre",
+   "sito": "Space",
+   "colore": "#b39bff"
+  },
+  {
+   "slug": "torino-mandibola-in-titanio-su-misura-per-ridare-funzioni-essenziali-a-un-18enne",
+   "titolo": "Torino, mandibola in titanio su misura per un 18enne",
+   "sito": "Health",
+   "colore": "#ff6b7a"
+  }
+ ]
+}

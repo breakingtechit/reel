@@ -1,0 +1,37 @@
+{
+ "giorno": "prova",
+ "formato": "classifica",
+ "variante": 0,
+ "voci": [
+  {
+   "slug": "eros-ramazzotti-su-canale-5-il-live-di-san-siro-diventa-un-evento-da-rivedere",
+   "titolo": "Eros Ramazzotti su Canale 5: scaletta e streaming del live",
+   "sito": "Music",
+   "colore": "#ff5fa2"
+  },
+  {
+   "slug": "belgio-de-wever-lascia-lo-stallo-sul-bilancio-apre-una-fase-di-incertezza-politi",
+   "titolo": "Belgio, De Wever si dimette: stallo sul bilancio da 10 miliardi",
+   "sito": "Space",
+   "colore": "#b39bff"
+  },
+  {
+   "slug": "byd-supera-fiat-in-europa-e-rende-piu-urgente-la-difesa-della-filiera-ue",
+   "titolo": "BYD supera Fiat in Europa: cosa cambia per l'auto Ue",
+   "sito": "Drive",
+   "colore": "#f2c200"
+  },
+  {
+   "slug": "chips-it-punta-sulla-progettazione-cosi-l-italia-prova-a-ridurre-il-divario-nei-",
+   "titolo": "Chips-IT punta sulla progettazione",
+   "sito": "Tech",
+   "colore": "#ffe14a"
+  },
+  {
+   "slug": "cina-dall-asteroide-all-orbita-bassa-lo-spazio-diventa-anche-industria",
+   "titolo": "Cina, dall’asteroide all’orbita bassa",
+   "sito": "Tech",
+   "colore": "#ffe14a"
+  }
+ ]
+}
