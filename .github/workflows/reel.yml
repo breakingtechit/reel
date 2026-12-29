@@ -9,6 +9,10 @@ on:
         description: "Video di prova, non viene pubblicato"
         type: boolean
         default: true
+      formato:
+        description: "Formato della prova"
+        type: choice
+        options: [automatico, numeri, vero, classifica]
 permissions:
   contents: write
 concurrency: reel
@@ -19,21 +23,21 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       PROVA: ${{ github.event_name == 'workflow_dispatch' && inputs.prova }}
+      FORMATO: ${{ inputs.formato }}
     steps:
       - uses: actions/checkout@v4
       - name: Gia' fatto oggi?
         id: g
         run: |
-          if [ "$PROVA" = "true" ]; then T=prova; else T=reel-$(TZ=Europe/Rome date +%F); fi
+          if [ "$PROVA" = "true" ]; then T=prova; [ "${FORMATO:-automatico}" = automatico ] || T="prova-$FORMATO"; else T=reel-$(TZ=Europe/Rome date +%F); fi
           echo "tag=$T" >> "$GITHUB_OUTPUT"
-          if [ "$T" != "prova" ] && gh release view "$T" >/dev/null 2>&1; then echo "fatto=1" >> "$GITHUB_OUTPUT"; fi
+          if [ "$PROVA" != "true" ] && gh release view "$T" >/dev/null 2>&1; then echo "fatto=1" >> "$GITHUB_OUTPUT"; fi
       - name: Monta
         if: steps.g.outputs.fatto != '1'
         run: |
           (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) >/dev/null
           npm i --no-save --silent puppeteer-core@24
-          python3 musica.py
-          if [ "$PROVA" = "true" ]; then Q=prova; else Q=1; fi
+          if [ "$PROVA" = "true" ]; then Q="prova&formato=$FORMATO"; else Q=1; fi
           DATI="https://vcxbgalddpxopdydqpbo.supabase.co/functions/v1/reel-breakingtech?dati=$Q" node monta.mjs
       - name: Consegna
         if: steps.g.outputs.fatto != '1'
@@ -41,7 +45,7 @@ jobs:
           T: ${{ steps.g.outputs.tag }}
         run: |
           [ -f reel.mp4 ] || exit 0
-          if [ "$T" = "prova" ]; then gh release delete prova --yes --cleanup-tag 2>/dev/null || true; fi
+          if [ "$PROVA" = "true" ]; then gh release delete "$T" --yes --cleanup-tag 2>/dev/null || true; fi
           gh release create "$T" reel.mp4 --title "$T" --notes "Video montato in automatico."
           # Un salvataggio a ogni giro tiene acceso il timer di GitHub.
           git config user.name "breakingtech"; git config user.email "actions@users.noreply.github.com"
