@@ -1,27 +1,27 @@
 {
- "giorno": "prova",
+ "giorno": "2027-01-01",
  "formato": "numeri",
  "voci": [
   {
-   "slug": "disney-supera-i-6-miliardi-di-dollari-al-box-office-globale-nel-2026",
-   "numero": "6 miliardi",
-   "titolo": "Disney oltre 6 miliardi di dollari al box office 2026",
-   "sito": "Movie",
-   "colore": "#ff3b4a"
-  },
-  {
-   "slug": "concorso-docenti-2027-aperte-le-domande-per-13-868-posti",
-   "numero": "13.868",
-   "titolo": "Concorso docenti 2027: domande aperte per 13.868 posti",
-   "sito": "Education",
-   "colore": "#7aa0ff"
-  },
-  {
-   "slug": "prysmian-rilevera-le-attivita-in-fibra-ottica-di-tkh-per-225-milioni",
-   "numero": "225 milioni",
-   "titolo": "Prysmian rileva il business fibra di TKH per 225 milioni",
    "sito": "Tech",
-   "colore": "#ffe14a"
+   "slug": "mozilla-attribuisce-al-dma-oltre-8-milioni-di-nuovi-utenti-firefox",
+   "colore": "#ffe14a",
+   "numero": "8 milioni",
+   "titolo": "Firefox guadagna 8 milioni di utenti grazie al DMA UE"
+  },
+  {
+   "sito": "Health",
+   "slug": "il-bambino-gesu-identifica-una-causa-genetica-nel-60-delle-epilessie-precoci",
+   "colore": "#ff6b7a",
+   "numero": "60%",
+   "titolo": "Il Bambino Gesù identifica una causa genetica nel 60% delle epilessie precoci"
+  },
+  {
+   "sito": "Economy",
+   "slug": "il-senato-da-il-via-libera-alla-manovra-da-oltre-26-miliardi",
+   "colore": "#35c4c9",
+   "numero": "26 miliardi",
+   "titolo": "Il Senato dà il via libera alla manovra da oltre 26 miliardi"
   }
  ]
 }
